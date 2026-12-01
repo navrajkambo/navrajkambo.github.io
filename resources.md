@@ -21,6 +21,12 @@ Useful cheatsheets and reference materials.
         </div>
         <div class="resource-name">My Grad School Personal Statement</div>
     </a>
+    <a href="assets/downloads/YOLO%20-%20UBC%20EECE%20568.pdf" class="resource-card" target="_blank">
+        <div class="resource-preview">
+            <img src="assets/YOLO%20-%20UBC%20EECE%20568.png" alt="EECE 568 YOLO Presentation">
+        </div>
+        <div class="resource-name">EECE 568 YOLO Presentation</div>
+    </a>
     <a href="assets/downloads/ELEX7790_VineBot_Proposal_rr.pdf" class="resource-card" target="_blank">
         <div class="resource-preview">
             <img src="assets/ELEX7790_VineBot_Proposal_rr.png" alt="ELEX7790 Capstone VineBot Proposal">
