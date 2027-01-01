@@ -28,7 +28,7 @@ for Robot Imitation Learning on PushT
                 Using Backpropagation and Reinforcement (Q) Learning to automate Robocode Royale
             </a>
         </h3>
-        <div class="project-venue">For my UBC CPEN 502 project, I was tasked with creating a look-up table and update the Q-function state space using reinforcement learning from scratch. I was also tasked with creating a neural network from scratch in python without using any formal neural network packages. Finally, I put these together so that I can have an MLP network feeding into an RL algorithm to play Robocode Royale. This combined network tells my robot what to do to achieve the highest probability of success (winning the tank battle). I chose to train my robot tank against a single opponent, "Tracker".</div>
+        <div class="project-venue">For my UBC CPEN 502 project, I was tasked with implementing RL Q-learning (LUT, Q-function with limited state-space) from scratch. I was also tasked with creating a neural network from scratch in python without using any formal machine learning python packages. Finally, I put these together so that I can have an MLP network feeding into an RL algorithm to play Robocode Royale. This combined network tells my robot what to do to achieve the highest probability of success (winning the tank battle). I chose to train my robot tank against a single opponent, "Tracker".</div>
         <div class="project-authors">N Kambo</div>
         <div class="project-year">2026</div>
         <div class="project-tags">
